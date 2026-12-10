@@ -1,11 +1,13 @@
 {
   "app": "hk_einarbeiten",
-  "version": "0.2.1",
-  "build": 3,
-  "apk": "https://github.com/laith3bew-commit/hk-einarbeiten-updates/releases/download/v0.2.1/HK-Einarbeiten-0.2.1.apk",
-  "sha256": "03d3fbfbcfe54658683406b549e6cd0792060e295b64adf290b7ee5c1193c711",
+  "version": "0.3.0",
+  "build": 4,
+  "apk": "https://github.com/laith3bew-commit/hk-einarbeiten-updates/releases/download/v0.3.0/HK-Einarbeiten-0.3.0.apk",
+  "sha256": "bae5cd4154e920bb3265a3bec1cb2d118339e84ecc3523bb5b58f4286d5405fb",
   "neuerungen": [
-    "Zugang zu den Videos leichter einrichten: Knopf „Zugang einrichten“ direkt auf der Startseite.",
-    "Der Lese-Schlüssel wird vor dem Speichern bei GitHub geprüft und sicher auf dem Handy abgelegt."
+    "Einarbeitungsnachweis als PDF: Am Ende deines Lernwegs zeigt die App, was du schon erledigt hast, und erstellt daraus einen Nachweis.",
+    "Du und die Leitung unterschreiben direkt am Handy mit dem Finger. Danach kannst du das PDF drucken oder teilen.",
+    "Kommen neue Lektionen dazu, druckst du einfach eine neue Version. Alle Versionen bleiben gespeichert.",
+    "Neue Personen geben jetzt auch Geburtsdatum und Anschrift an. Bei bestehenden Profilen fragt die App beim ersten Nachweis danach."
   ]
 }
