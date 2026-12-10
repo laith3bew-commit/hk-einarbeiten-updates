@@ -1,13 +1,11 @@
 {
   "app": "hk_einarbeiten",
-  "version": "0.2.0",
-  "build": 2,
-  "apk": "https://github.com/laith3bew-commit/hk-einarbeiten-updates/releases/download/v0.2.0/HK-Einarbeiten-0.2.0.apk",
-  "sha256": "bd1b520f2c75c0d55fd0e8ae46ff87fb54080502df3d93a415c5bef28cbee58e",
+  "version": "0.2.1",
+  "build": 3,
+  "apk": "https://github.com/laith3bew-commit/hk-einarbeiten-updates/releases/download/v0.2.1/HK-Einarbeiten-0.2.1.apk",
+  "sha256": "03d3fbfbcfe54658683406b549e6cd0792060e295b64adf290b7ee5c1193c711",
   "neuerungen": [
-    "Videos kommen jetzt direkt aus dem Internet: ein Tipp auf „Jetzt herunterladen“, und alle Videos landen in ihren Bereichen.",
-    "Neue Lektionen werden mit „Neu“ markiert, und das Handy meldet sie dir als Benachrichtigung.",
-    "Updates der App: Die App sagt dir, wenn eine neue Version da ist, und lädt sie auf Wunsch herunter.",
-    "Nach einem Update zeigt dir die App, was sich geändert hat."
+    "Zugang zu den Videos leichter einrichten: Knopf „Zugang einrichten“ direkt auf der Startseite.",
+    "Der Lese-Schlüssel wird vor dem Speichern bei GitHub geprüft und sicher auf dem Handy abgelegt."
   ]
 }
